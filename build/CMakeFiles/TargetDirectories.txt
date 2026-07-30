@@ -1,0 +1,4 @@
+C:/Users/porta/OneDrive/Documents/La plateforme/C++/Tron/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/porta/OneDrive/Documents/La plateforme/C++/Tron/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/porta/OneDrive/Documents/La plateforme/C++/Tron/build/Engine/CMakeFiles/TronEngine.dir
+C:/Users/porta/OneDrive/Documents/La plateforme/C++/Tron/build/Game/CMakeFiles/TronGame.dir

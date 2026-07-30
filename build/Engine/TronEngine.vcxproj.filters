@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Core\Input.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Core\Time.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Engine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Platform\Window.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Renderer\Renderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Core\Export.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Core\Input.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Core\Time.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\ECS\Registry.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Engine.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Math\Math.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Particles\ParticleSystem.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Physics\Collision.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Physics\SpatialGrid.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Platform\Window.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\Source\Renderer\Renderer.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\porta\OneDrive\Documents\La plateforme\C++\Tron\Engine\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{1BEB22B5-3618-34F0-B885-425B59C82015}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1722A20A-2798-34B6-AFAC-A9660CE6258D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
