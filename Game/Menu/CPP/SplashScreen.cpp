@@ -40,8 +40,4 @@ namespace Tron
         m_quote.Render(renderer);
     }
 
-    GameStateType SplashScreen::GetType() const noexcept
-    {
-        return GameStateType::Splash;
-    }
 }

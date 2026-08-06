@@ -63,8 +63,4 @@ namespace Tron
         );
     }
 
-    GameStateType LoseScreen::GetType() const noexcept
-    {
-        return GameStateType::Lose;
-    }
 }

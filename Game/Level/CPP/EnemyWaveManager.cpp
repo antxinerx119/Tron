@@ -7,11 +7,13 @@ namespace Tron
         m_difficulty.Reset();
         m_spawnTimer = 0.0F;
         m_spawnedEnemies = 0;
-        m_aliveEnemies = 0;
         m_spawnRequested = false;
     }
 
-    void EnemyWaveManager::Update(const float deltaTime)
+    void EnemyWaveManager::Update(
+        const float deltaTime,
+        const std::uint32_t aliveEnemies
+    )
     {
         const std::uint32_t targetCount =
             m_difficulty.GetEnemyCount();
@@ -24,11 +26,10 @@ namespace Tron
             {
                 m_spawnTimer = 0.0F;
                 ++m_spawnedEnemies;
-                ++m_aliveEnemies;
                 m_spawnRequested = true;
             }
         }
-        else if (m_aliveEnemies == 0U)
+        else if (aliveEnemies == 0U)
         {
             BeginNextWave();
         }
@@ -41,18 +42,12 @@ namespace Tron
         return requested;
     }
 
-    void EnemyWaveManager::NotifyEnemyDestroyed()
-    {
-        if (m_aliveEnemies > 0U)
-        {
-            --m_aliveEnemies;
-        }
-    }
-
-    bool EnemyWaveManager::IsWaveComplete() const noexcept
+    bool EnemyWaveManager::IsWaveComplete(
+        const std::uint32_t aliveEnemies
+    ) const noexcept
     {
         return m_spawnedEnemies >= m_difficulty.GetEnemyCount()
-            && m_aliveEnemies == 0U;
+            && aliveEnemies == 0U;
     }
 
     std::uint32_t EnemyWaveManager::GetCurrentWave() const noexcept
@@ -60,9 +55,9 @@ namespace Tron
         return m_difficulty.GetWave();
     }
 
-    std::uint32_t EnemyWaveManager::GetAliveEnemies() const noexcept
+    float EnemyWaveManager::GetEnemySpeedMultiplier() const noexcept
     {
-        return m_aliveEnemies;
+        return m_difficulty.GetEnemySpeedMultiplier();
     }
 
     void EnemyWaveManager::BeginNextWave()

@@ -47,8 +47,4 @@ namespace Tron
         );
     }
 
-    GameStateType WinScreen::GetType() const noexcept
-    {
-        return GameStateType::Win;
-    }
 }

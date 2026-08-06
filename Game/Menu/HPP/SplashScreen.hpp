@@ -17,9 +17,6 @@ namespace Tron
         void Update(float deltaTime) override;
         void Render(IUIRenderer& renderer) const override;
 
-        [[nodiscard]]
-        GameStateType GetType() const noexcept override;
-
     private:
         GameManager& m_gameManager;
         Text m_title;

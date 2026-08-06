@@ -71,8 +71,4 @@ namespace Tron
         );
     }
 
-    GameStateType MainMenu::GetType() const noexcept
-    {
-        return GameStateType::MainMenu;
-    }
 }

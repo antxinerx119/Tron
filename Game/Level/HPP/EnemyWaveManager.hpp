@@ -10,14 +10,15 @@ namespace Tron
     {
     public:
         void Start();
-        void Update(float deltaTime);
+        void Update(float deltaTime, std::uint32_t aliveEnemies);
 
         [[nodiscard]] bool ShouldSpawnEnemy();
-        void NotifyEnemyDestroyed();
 
-        [[nodiscard]] bool IsWaveComplete() const noexcept;
+        [[nodiscard]] bool IsWaveComplete(
+            std::uint32_t aliveEnemies
+        ) const noexcept;
         [[nodiscard]] std::uint32_t GetCurrentWave() const noexcept;
-        [[nodiscard]] std::uint32_t GetAliveEnemies() const noexcept;
+        [[nodiscard]] float GetEnemySpeedMultiplier() const noexcept;
 
     private:
         void BeginNextWave();
@@ -25,7 +26,6 @@ namespace Tron
         DifficultyManager m_difficulty;
         float m_spawnTimer {0.0F};
         std::uint32_t m_spawnedEnemies {0};
-        std::uint32_t m_aliveEnemies {0};
         bool m_spawnRequested {false};
     };
 }

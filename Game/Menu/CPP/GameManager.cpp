@@ -33,12 +33,6 @@ namespace Tron
                 m_gameManager.GetHUD().Render(renderer);
             }
 
-            [[nodiscard]]
-            GameStateType GetType() const noexcept override
-            {
-                return GameStateType::Playing;
-            }
-
         private:
             GameManager& m_gameManager;
         };
@@ -48,6 +42,12 @@ namespace Tron
 
     void GameManager::Initialize()
     {
+        if (m_currentState != nullptr)
+        {
+            m_currentState->OnExit();
+            m_currentState = nullptr;
+        }
+
         m_states.clear();
 
         m_states.emplace(

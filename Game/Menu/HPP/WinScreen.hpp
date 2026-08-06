@@ -25,9 +25,6 @@ namespace Tron
             bool leftButtonPressed
         );
 
-        [[nodiscard]]
-        GameStateType GetType() const noexcept override;
-
     private:
         GameManager& m_gameManager;
         Text m_title;
