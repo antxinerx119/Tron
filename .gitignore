@@ -1,0 +1,4 @@
+*.o
+/build/
+/Tron.zip
+/compile_check.txt
