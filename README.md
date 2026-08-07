@@ -65,8 +65,9 @@ La compilation génère `TronEngine.dll` et `TronDemo.exe` dans `build/Debug`.
 
 ```text
 Engine/UI/   Composants d'interface
+Game/Gameplay/ Boucle de jeu, caméra, tirs et ennemis
 Game/Level/  Génération de niveau et vagues
 Game/Menu/   États du jeu, menus et HUD
 Shaders/     Shaders HLSL
-Direct3D.cpp Démonstration Direct3D 11
+Direct3D.cpp Fenêtre, entrée Windows et rendu Direct3D 11
 ```

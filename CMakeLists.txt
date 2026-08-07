@@ -9,6 +9,7 @@ add_library(TronEngine SHARED
     Game/Level/CPP/DifficultyManager.cpp
     Game/Level/CPP/EnemyWaveManager.cpp
     Game/Level/CPP/LevelGenerator.cpp
+    Game/Gameplay/CPP/TronGame.cpp
     Game/Menu/CPP/Crosshair.cpp
     Game/Menu/CPP/GameManager.cpp
     Game/Menu/CPP/HUD.cpp
@@ -22,7 +23,12 @@ add_library(TronEngine SHARED
 set_target_properties(TronEngine PROPERTIES WINDOWS_EXPORT_ALL_SYMBOLS ON)
 target_compile_features(TronEngine PUBLIC cxx_std_17)
 
-add_executable(TronDemo WIN32 Direct3D.cpp)
+add_executable(
+    TronDemo
+    WIN32
+    Direct3D.cpp
+    Engine/Graphics/CPP/Direct3DRenderer.cpp
+)
 target_compile_features(TronDemo PRIVATE cxx_std_17)
 target_compile_definitions(TronDemo PRIVATE UNICODE _UNICODE)
 target_link_libraries(
