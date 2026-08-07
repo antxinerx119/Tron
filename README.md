@@ -41,6 +41,7 @@ Le moteur devra être compilé sous forme de bibliothèque dynamique.
 - Nelson Deschamps (`nelson`, `nelson-deschamps`) : structure initiale du dépôt et création des fichiers de documentation vides.
 - Olivier Portal (`olivier-portal`) : composants UI, menus, HUD, score, génération de niveau, vagues, difficulté et shader de post-traitement.
 - Antoine (`antxinerx119`) : `README` actuel, règles du `.gitignore`, rendu Direct3D 11, caméra, contrôles, démo jouable, configuration CMake et intégration des branches.
+- Mehdi (' Mehdichoucha ') : module Math + ECS complet du moteur TRON, une bibliothèque de calcul 3D et un système d'entités-composants
 
 ## Compilation
 
